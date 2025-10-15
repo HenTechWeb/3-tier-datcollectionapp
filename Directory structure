@@ -1,0 +1,15 @@
+3-tier-app/
+├─ frontend/
+│  ├─ Dockerfile
+│  ├─ index.php
+│  ├─ js/
+│  │   └─ app.js
+│  └─ css/
+│      └─ style.css       # <-- Added CSS folder and file
+├─ backend/
+│  ├─ Dockerfile
+│  ├─ main.py
+│  └─ requirements.txt
+├─ db/
+│  └─ init.sql
+└─ docker-compose.yml

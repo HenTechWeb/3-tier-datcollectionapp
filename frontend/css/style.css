@@ -1,0 +1,102 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Form Styling */
+form#userForm {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+form#userForm input,
+form#userForm select,
+form#userForm textarea,
+form#userForm button {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+form#userForm input:focus,
+form#userForm select:focus,
+form#userForm textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74,144,226,0.5);
+}
+
+form#userForm button {
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+form#userForm button:hover {
+    background-color: #357ABD;
+}
+
+/* Messages Container */
+#messages {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    overflow-y: auto;
+    max-height: 500px;
+}
+
+/* Individual Message Styling */
+#messages p {
+    background-color: #f0f4ff;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    word-wrap: break-word;
+    transition: transform 0.2s ease;
+}
+
+#messages p:hover {
+    transform: translateY(-2px);
+}
+
+/* Highlight user info */
+#messages b {
+    color: #4a90e2;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    form#userForm, #messages {
+        width: 90%;
+        padding: 15px;
+    }
+}
